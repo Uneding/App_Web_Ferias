@@ -15,7 +15,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("App_Web_Ferias")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+25c5f4ae1357dfa934bb993901de2c103855a72e")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+688c807f8c8b6b37a9f6aa80687db4187ce8fb4c")]
 [assembly: System.Reflection.AssemblyProductAttribute("App_Web_Ferias")]
 [assembly: System.Reflection.AssemblyTitleAttribute("App_Web_Ferias")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
